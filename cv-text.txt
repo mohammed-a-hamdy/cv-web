@@ -1,0 +1,205 @@
+                                                                                                                        
+Contact
+heroboy107@gmail.com
+www.linkedin.com/in/mohammed-
+ahmed-4590ab97    (LinkedIn)
+github.com/mohammed-a-hamdy
+(Personal)
+Top Skills
+SDET
+Agile Testing
+Test Automation
+Certifications
+Foundations of Project Management
+API Test Automation with Postman
+React Development Nanodegree
+ISTQB foundation level
+Mohammed Ahmed
+QA Testing Software Engineer | ISTQB, MERN, PO
+Giza, Al Jizah, Egypt
+Summary
+QA Engineer specializing in both Manual Testing and Test
+Automation, with strong experience across fintech, education,
+payroll, and healthcare domains. I bring hands-on proficiency in
+functional testing, regression testing, integration testing, API testing,
+usability testing, cross-browser testing, performance testing, and
+end-to-end testing. My technical background with Node.js, Python,
+ReactJS, REST APIs, and SQL enables me to thoroughly validate
+and troubleshoot complex, data-driven web applications.
+Certified with ISTQB Foundation Level, I apply proven QA
+methodologies, SDLC, STLC, test planning, test case design, defect
+management, and root cause analysis to ensure the delivery of
+secure and user-centric software. I excel in creating detailed test
+documentation including test plans, test scenarios, test cases, and
+bug reports, while collaborating closely with developers, product
+managers, and stakeholders in agile and Scrum environments.
+My automation testing experience includes developing and
+maintaining scalable test scripts, optimizing regression suites,
+and improving CI/CD processes using tools and frameworks
+such as Selenium WebDriver, Playwright, Cypress, PyTest, Jest,
+Robot Framework, Postman, Newman, Rest Assured, JMeter,
+Locust, Mocha, Chai, and Appium for mobile automation. I leverage
+automation best practices to reduce manual effort, increase test
+coverage, and accelerate high-quality releases.
+I am also experienced with test management and bug-tracking tools
+including Jira, Azure DevOps, TestRail, Zephyr, Xray, Bugzilla, and
+MantisBT. My CI/CD exposure includes GitHub Actions, GitLab CI,
+Jenkins, CircleCI, and Docker-based testing environments. I am
+proficient in using browser debugging tools, Charles Proxy, Swagger,
+and SQL/NoSQL databases for data validation and backend testing.
+                                                                                                                 Page 1 of 6
+----------------Page (0) Break----------------
+                                                                                                                        
+With a React Development Nanodegree, I am skilled in validating
+dynamic UI/UX flows and ensuring consistent performance across
+responsive interfaces. Driven, adaptable, and detail-oriented, I
+bring a proven track record of delivering high-quality results and
+continuously improving QA processes across diverse industries.
+Experience
+Make IT Simple
+QA Engineer
+January 2024 - July 2025 (1 year 7 months)
+United Kingdom
+Develop and implement QA strategies, test plans, and test cases specifically
+tailored for UK payroll software, ensuring compliance with relevant legislation
+and regulations (e.g., HMRC guidelines).
+Conduct thorough testing of payroll software applications, including functional,
+regression, performance, and user acceptance testing, to ensure accurate
+payroll calculations and reporting.
+Identify, document, and track defects related to payroll processing,
+tax calculations, and compliance issues using appropriate tools and
+methodologies.
+Collaborate with cross-functional teams, including payroll specialists,
+developers, and product managers, to understand project requirements and
+provide feedback on quality-related issues specific to payroll functionalities.
+Jump - Advisor AI
+QA Analyst – AI
+November 2023 - January 2024 (3 months)
+United States
+Conducted comprehensive manual testing of web and mobile applications
+(Android and iOS) for an AI-powered notetaker platform, ensuring high
+standards of quality and usability.
+Identified, documented, and reported a wide range of bugs and usability issues
+within a 20-hour contract period, providing clear steps to reproduce, detailed
+descriptions, and supporting screenshots or video captures.
+Tested and validated integrations with major CRMs, VOIP services, and
+multiple calendar providers (including Microsoft Outlook, Google Calendar, and
+                                                                                                                 Page 2 of 6
+----------------Page (1) Break----------------
+                                                                                                                        
+Microsoft Exchange), as well as conference platforms (Zoom, Google Meet,
+Microsoft Teams).
+Evaluated the reliability and user experience of the AI notetaker across
+supported platforms, focusing on recording accuracy and interface
+intuitiveness.
+Reviewed onboarding flows and documentation, highlighting gaps and
+providing actionable feedback to improve the new user experience.
+Collaborated asynchronously with a distributed team, demonstrating strong
+time management and independent work skills.
+Provided user experience feedback and suggested enhancements to drive
+overall product quality and customer satisfaction.
+Utilized strong written communication skills to deliver clear, concise, and
+actionable QA reports.
+Dijitalblocks
+QA Consultant
+August 2023 - January 2024 (6 months)
+London, UK
+Develop and implement QA strategies, test plans, and test cases based on
+project requirements and specifications.
+Conduct thorough testing of software applications, including functional,
+regression, performance, and user acceptance testing.
+Egyptian Drug Authority
+QA & System analyst
+January 2021 - January 2024 (3 years 1 month)
+Cairo, Egypt
+BLUEHALO LIMITED
+QA Analyst
+May 2023 - August 2023 (4 months)
+United States
+Develop and implement QA strategies, test plans, and test cases specifically
+tailored for an e-commerce price monitoring application, ensuring accuracy
+and reliability of price data collection and reporting.
+                                                                                                                 Page 3 of 6
+----------------Page (2) Break----------------
+                                                                                                                        
+Conduct thorough testing of the application, including functional, regression,
+performance, and user acceptance testing, to ensure that price monitoring
+features work as intended across various e-commerce platforms.
+Golem Network
+QA Tester - Decentralized Software
+April 2023 - August 2023 (5 months)
+Switzerland
+Performed comprehensive testing of Ray on Golem, a solution enabling
+seamless execution of distributed Python applications using Ray on the
+decentralized Golem Network.
+Validated the integration between Ray’s distributed computing framework
+and Golem’s decentralized compute marketplace, ensuring Python workloads
+could be parallelized and executed across multiple remote machines without
+code changes.
+Designed and executed test cases covering Ray Core functionalities, including
+tasks, actors, and remote object management, both locally and on Golem
+clusters.
+Configured and launched Ray clusters on Golem using YAML-based resource
+definitions, verifying autoscaling, cost management, and resource allocation
+features.
+Assessed system reliability and performance for CPU-intensive AI/ML and
+general Python workloads, and provided feedback on the beta GPU support
+experience.
+Documented and reported bugs, edge cases, and usability issues with clear
+reproduction steps, logs, and configuration details.
+Evaluated user experience, from local development to distributed deployment,
+and suggested enhancements for onboarding, cluster management, and
+documentation clarity.
+Collaborated asynchronously with global teams, leveraging written
+communication to deliver actionable QA insights and recommendations.
+Native Force LLC
+                                                                                                                 Page 4 of 6
+----------------Page (3) Break----------------
+                                                                                                                        
+QA Specialist - Payments 
+January 2023 - May 2023 (5 months)
+Cyprus
+Conducted end-to-end testing of payment processing solutions for Native
+Force, a company specializing in robust and secure payment system validation
+across web and mobile platforms.
+Designed and executed comprehensive test cases for a variety of payment
+gateways, ensuring seamless integration, transaction reliability, and
+compliance with industry standards (PCI DSS, SCA, etc.).
+Validated payment flows including credit/debit card transactions, digital wallets,
+and alternative payment methods, identifying and documenting bugs, edge
+cases, and inconsistencies.
+Performed regression, functional, and negative testing to guarantee system
+stability and data integrity during high-volume and edge-case scenarios.
+Collaborated with developers and product managers to clarify requirements,
+reproduce issues, and verify fixes, using detailed reports with logs,
+screenshots, and step-by-step reproduction instructions.
+Evaluated user experience during the checkout process, providing actionable
+feedback to improve clarity, error handling, and overall customer satisfaction.
+Reviewed and contributed to QA documentation and test plans, ensuring
+coverage of new features and payment provider updates.
+Worked independently in a fully remote, asynchronous environment,
+demonstrating strong time management and communication skills.
+E+
+QA Analyst
+January 2020 - December 2021 (2 years)
+United Kingdom
+Participate in code reviews and provide input on quality-related aspects of
+software development.
+Review and analyze system specifications to ensure comprehensive test
+coverage.
+                                                                                                                 Page 5 of 6
+----------------Page (4) Break----------------
+                                                                                                                        
+NCR Corporation
+Junior QA
+September 2018 - January 2020 (1 year 5 months)
+Giza Governorate, Egypt
+- Identify, document, and track defects using appropriate tools and
+methodologies.
+- Collaborate with cross-functional teams to understand project requirements
+and provide feedback on quality-related issues.
+Education
+Cairo University
+Bachelor's degree, Information Systems and decision support  · (2012 - 2016)
+                                                                                                                 Page 6 of 6
+----------------Page (5) Break----------------

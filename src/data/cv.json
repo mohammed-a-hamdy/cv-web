@@ -1,0 +1,272 @@
+{
+    "personalInfo": {
+        "name": "Mohammed A. Hamdy",
+        "title": "QA Testing Software Engineer | ISTQB, MERN, PO",
+        "location": "Giza, Al Jizah, Egypt +2 GMT",
+        "email": "m.ahmed94dev@gmail.com",
+        "contacts": [
+            {
+                "type": "email",
+                "value": "m.ahmed94dev@gmail.com",
+                "url": "mailto:m.ahmed94dev@gmail.com"
+            },
+            {
+                "type": "linkedin",
+                "value": "LinkedIn",
+                "url": "https://www.linkedin.com/in/mohammed-ahmed-4590ab97"
+            },
+            {
+                "type": "github",
+                "value": "GitHub",
+                "url": "https://github.com/mohammed-a-hamdy"
+            },
+            {
+                "type": "whatsapp",
+                "value": "+201027711744",
+                "url": "https://wa.me/201027711744"
+            },
+            {
+                "type": "upwork",
+                "value": "Upwork",
+                "url": "https://www.upwork.com/freelancers/mohammedahmed19"
+            }
+        ],
+        "summary": "QA Engineer specializing in both Manual Testing and Test Automation, with strong experience across fintech, education, payroll, and healthcare domains. I bring hands-on proficiency in functional testing, regression testing, integration testing, API testing, usability testing, cross-browser testing, performance testing, and end-to-end testing. My technical background with Node.js, Python, ReactJS, REST APIs, and SQL enables me to thoroughly validate and troubleshoot complex, data-driven web applications."
+    },
+    "skills": {
+        "domains": [
+            "Fintech",
+            "Education",
+            "Payroll",
+            "Healthcare",
+            "E-commerce",
+            "Shopify"
+        ],
+        "top": [
+            "SDET",
+            "Agile Testing",
+            "Test Automation",
+            "Performance Testing",
+            "API Testing"
+        ],
+        "languages": [
+            "JavaScript",
+            "TypeScript",
+            "Python",
+            "SQL"
+        ],
+        "frameworks": [
+            "React",
+            "Next.js",
+            "Node.js",
+            "Express"
+        ],
+        "testing": [
+            "Selenium WebDriver",
+            "Playwright",
+            "Cypress",
+            "PyTest",
+            "Jest",
+            "Robot Framework",
+            "Postman",
+            "Newman",
+            "Rest Assured",
+            "JMeter",
+            "Locust",
+            "Mocha",
+            "Chai",
+            "Appium"
+        ],
+        "tools": [
+            "Jira",
+            "Azure DevOps",
+            "TestRail",
+            "Zephyr",
+            "Xray",
+            "Bugzilla",
+            "MantisBT",
+            "GitHub Actions",
+            "GitLab CI",
+            "Jenkins",
+            "Docker"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "API Test Automation with Postman",
+            "issuer": "Applitools",
+            "date": "Jun 2024",
+            "credentialId": "01d3227a",
+            "skills": [
+                "API",
+                "Automation",
+                "Postman"
+            ]
+        },
+        {
+            "name": "Foundations of Project Management",
+            "issuer": "Google",
+            "date": "Jun 2024",
+            "credentialId": "FYW6BD9SNLZ7"
+        },
+        {
+            "name": "React Development Nanodegree",
+            "issuer": "Udacity",
+            "date": "Mar 2022"
+        },
+        {
+            "name": "ISTQB Foundation Level",
+            "issuer": "ISTQB®",
+            "date": "Sep 2020"
+        }
+    ],
+    "experience": [
+        {
+            "company": "Make IT Simple",
+            "role": "QA Engineer",
+            "duration": "Jan 2024 - July 2025",
+            "location": "United Kingdom",
+            "description": "Develop and implement QA strategies for UK payroll software.",
+            "achievements": [
+                "Ensured compliance with HMRC guidelines.",
+                "Conducted functional, regression, performance, and UAT testing.",
+                "Identified defects in payroll processing and tax calculations."
+            ]
+        },
+        {
+            "company": "Jump - Advisor AI",
+            "role": "QA Analyst – AI",
+            "duration": "Nov 2023 - Jan 2024",
+            "location": "United States",
+            "description": "Manual testing of web and mobile apps for an AI-powered notetaker platform.",
+            "achievements": [
+                "Reported wide range of bugs and usability issues.",
+                "Validated integrations with CRMs, VOIP, and calendar providers.",
+                "Evaluated AI reliability and recording accuracy.",
+                "Collaborated asynchronously with distributed team."
+            ]
+        },
+        {
+            "company": "Dijitalblocks",
+            "role": "QA Consultant",
+            "duration": "Aug 2023 - Jan 2024",
+            "location": "London, UK",
+            "description": "Developed QA strategies and test plans based on project requirements."
+        },
+        {
+            "company": "Golem Network",
+            "role": "QA Tester - Decentralized Software",
+            "duration": "Apr 2023 - Aug 2023",
+            "location": "Switzerland",
+            "description": "Comprehensive testing of Ray on Golem decentralized network.",
+            "achievements": [
+                "Validated integration between Ray and Golem.",
+                "Designed test cases/scenarios for Ray Core functionalities.",
+                "Assessed system reliability for AI/ML workloads."
+            ]
+        },
+        {
+            "company": "Native Force LLC",
+            "role": "QA Specialist - Payments",
+            "duration": "Jan 2023 - May 2023",
+            "location": "Cyprus",
+            "description": "End-to-end testing of payment processing solutions.",
+            "achievements": [
+                "Validated payment gateways and compliance (PCI DSS, SCA).",
+                "Tested credit/debit, digital wallets, and alternative payments.",
+                "Collaborated with developers to verify fixes."
+            ]
+        },
+        {
+            "company": "BLUEHALO LIMITED",
+            "role": "QA Analyst",
+            "duration": "May 2023 - Aug 2023",
+            "location": "United States",
+            "description": "QA for e-commerce price monitoring application.",
+            "achievements": [
+                "Ensured accuracy of price data collection.",
+                "Conducted functional and regression testing."
+            ]
+        },
+        {
+            "company": "Egyptian Drug Authority",
+            "role": "QA & System Analyst",
+            "duration": "Jan 2021 - Jan 2024",
+            "location": "Cairo, Egypt",
+            "description": "System analysis and QA."
+        },
+        {
+            "company": "E+",
+            "role": "QA Analyst",
+            "duration": "Jan 2020 - Dec 2021",
+            "location": "United Kingdom",
+            "description": "Participated in code reviews and analyzed system specifications."
+        },
+        {
+            "company": "NCR Corporation",
+            "role": "Junior QA",
+            "duration": "Sep 2018 - Jan 2020",
+            "location": "Giza, Egypt",
+            "description": "Defect tracking and cross-functional collaboration."
+        }
+    ],
+    "education": [
+        {
+            "institution": "Cairo University",
+            "degree": "Bachelor's degree, Information Systems and Decision Support",
+            "year": "2012 - 2016"
+        }
+    ],
+    "projectDomains": [
+        {
+            "name": "Payroll Tech",
+            "company": "Make IT Simple",
+            "description": "Compliance and tax calculation validation for UK payroll systems.",
+            "tags": [
+                "Compliance",
+                "Tax",
+                "Data Accuracy"
+            ]
+        },
+        {
+            "name": "Artificial Intelligence",
+            "company": "Jump - Advisor AI",
+            "description": "Quality assurance for AI-powered note-taking and voice analysis.",
+            "tags": [
+                "AI",
+                "Voice",
+                "Usability"
+            ]
+        },
+        {
+            "name": "Fintech & Payments",
+            "company": "Native Force LLC",
+            "description": "End-to-end testing of secure payment gateways and digital wallets.",
+            "tags": [
+                "PCI DSS",
+                "Payments",
+                "Security"
+            ]
+        },
+        {
+            "name": "Decentralized Computing",
+            "company": "Golem Network",
+            "description": "Distributed application testing on decentralized blockchain networks.",
+            "tags": [
+                "Blockchain",
+                "Distributed Systems",
+                "Python"
+            ]
+        },
+        {
+            "name": "E-commerce",
+            "company": "BLUEHALO",
+            "description": "Validation of price monitoring and data collection systems.",
+            "tags": [
+                "Data",
+                "E-commerce",
+                "Analytics"
+            ]
+        }
+    ]
+}

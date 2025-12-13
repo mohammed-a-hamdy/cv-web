@@ -1,0 +1,21 @@
+:root {
+    --mantine-color-body: #ffffff;
+}
+
+[data-mantine-color-scheme='dark'] :root {
+    --mantine-color-body: #000000;
+}
+
+body {
+    background-color: var(--mantine-color-body);
+}
+
+.mantine-rotate-0 {
+    transform: rotate(0deg);
+    transition: transform 150ms ease;
+}
+
+.mantine-rotate-90 {
+    transform: rotate(90deg);
+    transition: transform 150ms ease;
+}
