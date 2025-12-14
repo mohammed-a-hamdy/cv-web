@@ -30,8 +30,7 @@
                 "value": "Upwork",
                 "url": "https://www.upwork.com/freelancers/mohammedahmed19"
             }
-        ],
-        "summary": "QA Engineer specializing in both Manual Testing and Test Automation, with strong experience across fintech, education, payroll, and healthcare domains. I bring hands-on proficiency in functional testing, regression testing, integration testing, API testing, usability testing, cross-browser testing, performance testing, and end-to-end testing. My technical background with Node.js, Python, ReactJS, REST APIs, and SQL enables me to thoroughly validate and troubleshoot complex, data-driven web applications."
+        ]
     },
     "skills": {
         "domains": [
@@ -53,13 +52,15 @@
             "JavaScript",
             "TypeScript",
             "Python",
-            "SQL"
+            "SQL",
+            "Java"
         ],
         "frameworks": [
             "React",
             "Next.js",
             "Node.js",
-            "Express"
+            "Express",
+            "FastAPI"
         ],
         "testing": [
             "Selenium WebDriver",
@@ -118,12 +119,17 @@
             "name": "ISTQB Foundation Level",
             "issuer": "ISTQB®",
             "date": "Sep 2020"
+        },
+        {
+            "name": "Digital Governance Training Program",
+            "issuer": "National Anti-Corruption Academy (ACA)",
+            "date": "Sep 2023"
         }
     ],
     "experience": [
         {
             "company": "Make IT Simple",
-            "role": "QA Engineer",
+            "role": "Senior QA Engineer",
             "duration": "Jan 2024 - July 2025",
             "location": "United Kingdom",
             "description": "Develop and implement QA strategies for UK payroll software.",
@@ -135,7 +141,7 @@
         },
         {
             "company": "Jump - Advisor AI",
-            "role": "QA Analyst – AI",
+            "role": "QA Domain Specialist – AI",
             "duration": "Nov 2023 - Jan 2024",
             "location": "United States",
             "description": "Manual testing of web and mobile apps for an AI-powered notetaker platform.",
@@ -151,11 +157,16 @@
             "role": "QA Consultant",
             "duration": "Aug 2023 - Jan 2024",
             "location": "London, UK",
-            "description": "Developed QA strategies and test plans based on project requirements."
+            "description": "Developed QA strategies and test plans based on project requirements.",
+            "achievements": [
+                "Conducted functional, regression, performance, and UAT testing.",
+                "Identified defects in Social Media platform.",
+                "Managed and built the testing plan for chatting app and CX first platform."
+            ]
         },
         {
             "company": "Golem Network",
-            "role": "QA Tester - Decentralized Software",
+            "role": "QA Domain Specialist - Decentralized Software",
             "duration": "Apr 2023 - Aug 2023",
             "location": "Switzerland",
             "description": "Comprehensive testing of Ray on Golem decentralized network.",
@@ -167,7 +178,7 @@
         },
         {
             "company": "Native Force LLC",
-            "role": "QA Specialist - Payments",
+            "role": "QA Domain Specialist - Payments",
             "duration": "Jan 2023 - May 2023",
             "location": "Cyprus",
             "description": "End-to-end testing of payment processing solutions.",
@@ -179,7 +190,7 @@
         },
         {
             "company": "BLUEHALO LIMITED",
-            "role": "QA Analyst",
+            "role": "Senior QA Analyst",
             "duration": "May 2023 - Aug 2023",
             "location": "United States",
             "description": "QA for e-commerce price monitoring application.",
@@ -190,10 +201,15 @@
         },
         {
             "company": "Egyptian Drug Authority",
-            "role": "QA & System Analyst",
+            "role": "Senior QA Analyst",
             "duration": "Jan 2021 - Jan 2024",
             "location": "Cairo, Egypt",
-            "description": "System analysis and QA."
+            "description": "Developed and implemented QA strategies for the Digital Transforamtion phase of EDA.",
+            "achievements": [
+                "Ensured compliance with EDA regulations and WHO digital health standards.",
+                "Conducted functional, regression, performance, and UAT testing for 12 digital transformation modules.",
+                "Identified defects in pharmaceutical registration workflows and drug track-and-trace systems."
+            ]
         },
         {
             "company": "E+",
