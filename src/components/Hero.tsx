@@ -1,5 +1,5 @@
 import { Container, Title, Text, Group, Button, Stack, Avatar, Badge } from '@mantine/core';
-import { IconMail, IconBrandLinkedin, IconBrandGithub, IconMapPin, IconBrandWhatsapp, IconBrandUpwork } from '@tabler/icons-react';
+import { IconMail, IconBrandLinkedin, IconBrandGithub, IconMapPin, IconBrandWhatsapp } from '@tabler/icons-react';
 import cvData from '@/data/cv.json';
 import { CVData } from '@/types';
 
@@ -50,8 +50,7 @@ export function Hero() {
                                     contact.type === 'email' ? <IconMail size={18} /> :
                                         contact.type === 'linkedin' ? <IconBrandLinkedin size={18} /> :
                                             contact.type === 'whatsapp' ? <IconBrandWhatsapp size={18} /> :
-                                                contact.type === 'upwork' ? <IconBrandUpwork size={18} /> :
-                                                    <IconBrandGithub size={18} />
+                                                <IconBrandGithub size={18} />
                                 }
                             >
                                 {contact.value}
