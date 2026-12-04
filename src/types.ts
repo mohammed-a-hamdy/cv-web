@@ -11,6 +11,7 @@ export interface ExperienceItem {
     location: string;
     description: string;
     achievements?: string[];
+    tech?: string[];
 }
 
 export interface EducationItem {
@@ -28,9 +29,10 @@ export interface CertificationItem {
     skills?: string[];
 }
 
-export interface DomainItem {
+export interface FeaturedProjectItem {
     name: string;
-    company: string;
+    category: string;
+    organization: string;
     description: string;
     tags: string[];
 }
@@ -38,15 +40,20 @@ export interface DomainItem {
 export interface SkillsData {
     domains: string[];
     top: string[];
+    aiAndLlm: string[];
     languages: string[];
-    frameworks: string[];
+    frontendAndWeb: string[];
+    mobile: string[];
+    backendAndData: string[];
+    cloudAndDevops: string[];
     testing: string[];
-    tools: string[];
 }
 
 export interface PersonalInfo {
     name: string;
     title: string;
+    yearsExperience: string;
+    highlights: string[];
     location: string;
     email: string;
     contacts: Contact[];
@@ -59,5 +66,5 @@ export interface CVData {
     certifications: CertificationItem[];
     experience: ExperienceItem[];
     education: EducationItem[];
-    projectDomains: DomainItem[];
+    featuredProjects: FeaturedProjectItem[];
 }

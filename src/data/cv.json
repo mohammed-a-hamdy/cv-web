@@ -1,9 +1,17 @@
 {
     "personalInfo": {
         "name": "Mohammed A. Hamdy",
-        "title": "QA Testing Software Engineer | ISTQB, MERN, PO",
-        "location": "Giza, Al Jizah, Egypt +2 GMT",
+        "title": "Lead Full-Stack Web & Mobile Engineer | AI Systems & Technical Architecture",
+        "yearsExperience": "8+ Years Experience",
+        "highlights": [
+            "8+ Years Experience",
+            "Tech Lead",
+            "Full-Stack Web & Mobile",
+            "AI / LLM & MCP Systems"
+        ],
+        "location": "Giza, Egypt (GMT+2) • Remote Worldwide",
         "email": "m.ahmed94dev@gmail.com",
+        "summary": "Lead Full-Stack Web & Mobile Engineer with 8+ years of experience (2018–Present) architecting, shipping, and scaling production web applications, cross-platform & native mobile apps, distributed data pipelines, and AI-powered products. Hands-on technical leader across TypeScript, Next.js, React, React Native, Expo, Native Android (Kotlin/Java), Python, FastAPI, and Node.js, specializing in production AI engineering—including multi-provider LLM orchestration, MCP servers, agentic tool-calling workflows, SSE streaming, and evidence-containment guardrails. Grounded in deep SDET and quality-engineering discipline across MedTech, Fintech, B2B E-commerce, and SaaS to deliver resilient, maintainable systems from architecture to production.",
         "contacts": [
             {
                 "type": "email",
@@ -34,62 +42,134 @@
     },
     "skills": {
         "domains": [
-            "Fintech",
-            "Education",
-            "Payroll",
-            "Healthcare",
-            "E-commerce",
-            "Shopify"
+            "AI & Agentic Systems",
+            "MedTech & Regulatory Tech (EUDAMED / FDA)",
+            "B2B Marketplaces & E-commerce",
+            "Shopify & Experimentation SaaS",
+            "Fintech, Payments & Payroll",
+            "Consumer Mobile & Wearables / IoT",
+            "Healthcare & Digital Governance",
+            "Decentralized Computing"
         ],
         "top": [
-            "SDET",
-            "Agile Testing",
-            "Test Automation",
-            "Performance Testing",
-            "API Testing"
+            "Technical Leadership & Architecture",
+            "Full-Stack Web Engineering",
+            "Cross-Platform & Native Mobile",
+            "AI / LLM & Agentic Engineering",
+            "MCP & Tool-Calling Systems",
+            "API & Microservices Design",
+            "Distributed ETL & Data Pipelines",
+            "Quality Engineering & Reliability (SDET)",
+            "Agile Delivery & Product Ownership"
+        ],
+        "aiAndLlm": [
+            "Model Context Protocol (MCP)",
+            "Anthropic Claude SDK",
+            "OpenAI SDK",
+            "Vercel AI SDK",
+            "DeepSeek & OpenRouter",
+            "Agentic Tool-Calling Loops",
+            "LLM Guardrails & Evidence Containment",
+            "SSE Streaming & Token Metering",
+            "AI Coding Agents (Claude Code, Codex)",
+            "Custom Agent Skills & Workflows",
+            "Prompt Engineering & Evals",
+            "NLP (NLTK, RapidFuzz)",
+            "OCR (Tesseract.js)"
         ],
         "languages": [
-            "JavaScript",
             "TypeScript",
+            "JavaScript (ES2024+)",
             "Python",
             "SQL",
-            "Java"
+            "Kotlin",
+            "Java",
+            "Swift",
+            "HTML5 & CSS3",
+            "CFML (Lucee)",
+            "Bash / Shell"
         ],
-        "frameworks": [
-            "React",
-            "Next.js",
-            "Node.js",
-            "Express",
-            "FastAPI"
+        "frontendAndWeb": [
+            "Next.js (App Router)",
+            "React 19",
+            "Vite",
+            "Tailwind CSS",
+            "Mantine UI",
+            "Radix UI / shadcn/ui",
+            "TanStack Query & Table",
+            "Zustand",
+            "React Router",
+            "React Hook Form & Zod",
+            "Tiptap / Plate Rich Text",
+            "Apache ECharts & Chart.js",
+            "Leaflet Maps",
+            "WebSockets / Socket.IO",
+            "Shopify Apps & Polaris"
         ],
-        "testing": [
-            "Selenium WebDriver",
-            "Playwright",
-            "Cypress",
-            "PyTest",
-            "Jest",
-            "Robot Framework",
-            "Postman",
-            "Newman",
-            "Rest Assured",
-            "JMeter",
-            "Locust",
-            "Mocha",
-            "Chai",
+        "mobile": [
+            "React Native",
+            "Expo & Expo Router",
+            "EAS Build & OTA",
+            "Native Android (Kotlin / Java)",
+            "Android Widgets & Broadcast Receivers",
+            "Android Notification Listeners",
+            "Bluetooth Classic Protocol",
+            "iOS & CocoaPods",
+            "Offline-First Mobile (SQLite / Expo SQLite)",
+            "React Navigation",
+            "Reanimated & Gesture Handler",
+            "Geolocation & WebView Bridges",
+            "Firebase Mobile SDK",
             "Appium"
         ],
-        "tools": [
-            "Jira",
-            "Azure DevOps",
-            "TestRail",
-            "Zephyr",
-            "Xray",
-            "Bugzilla",
-            "MantisBT",
+        "backendAndData": [
+            "FastAPI",
+            "Node.js & Express",
+            "Bun",
+            "REST APIs & OpenAPI / Swagger",
+            "SOAP / XML / XSD (Zeep, lxml, Domibus AS4)",
+            "PostgreSQL (Neon)",
+            "MySQL (Async aiomysql / PyMySQL)",
+            "MongoDB (PyMongo)",
+            "Elasticsearch",
+            "ClickHouse",
+            "SQLite",
+            "Firebase (Firestore, Auth, Storage)",
+            "Prisma ORM",
+            "SQLAlchemy",
+            "Better Auth, PyJWT & Argon2",
+            "Stripe Billing, Webhooks & VAT Metering",
+            "Pandas & ETL Pipelines",
+            "PDF & Document Generation (ReportLab, xhtml2pdf)"
+        ],
+        "cloudAndDevops": [
+            "Docker & Docker Compose",
+            "AWS (S3, CloudFront, CloudWatch, Kinesis)",
+            "Cloudflare Workers & Edge",
+            "Vercel & Serverless Functions",
             "GitHub Actions",
             "GitLab CI",
-            "Jenkins",
-            "Docker"
+            "Jenkins & CircleCI",
+            "PM2 & Linux Server Deployment",
+            "Sentry & OpenTelemetry",
+            "Amplitude Analytics",
+            "Monorepos (pnpm / Turborepo)",
+            "Git & Release Engineering"
+        ],
+        "testing": [
+            "Playwright",
+            "Cypress",
+            "Jest & Bun Test",
+            "PyTest",
+            "React Testing Library",
+            "Android JUnit & Instrumentation",
+            "Selenium WebDriver",
+            "Robot Framework",
+            "Postman, Newman & Bruno",
+            "Rest Assured",
+            "JMeter & Locust",
+            "Mocha & Chai",
+            "Jira, Azure DevOps, TestRail, Zephyr & Xray"
         ]
     },
     "certifications": [
@@ -108,181 +188,334 @@
             "name": "Foundations of Project Management",
             "issuer": "Google",
             "date": "Jun 2024",
-            "credentialId": "FYW6BD9SNLZ7"
-        },
-        {
-            "name": "React Development Nanodegree",
-            "issuer": "Udacity",
-            "date": "Mar 2022"
-        },
-        {
-            "name": "ISTQB Foundation Level",
-            "issuer": "ISTQB®",
-            "date": "Sep 2020"
+            "credentialId": "FYW6BD9SNLZ7",
+            "skills": [
+                "Technical Leadership",
+                "Agile",
+                "Project Management"
+            ]
         },
         {
             "name": "Digital Governance Training Program",
             "issuer": "National Anti-Corruption Academy (ACA)",
-            "date": "Sep 2023"
+            "date": "Sep 2023",
+            "skills": [
+                "Digital Governance",
+                "Compliance"
+            ]
+        },
+        {
+            "name": "React Development Nanodegree",
+            "issuer": "Udacity",
+            "date": "Mar 2022",
+            "skills": [
+                "React",
+                "JavaScript",
+                "Frontend Architecture"
+            ]
+        },
+        {
+            "name": "ISTQB Foundation Level",
+            "issuer": "ISTQB®",
+            "date": "Sep 2020",
+            "skills": [
+                "Software Quality",
+                "SDLC",
+                "Test Architecture"
+            ]
+        }
+    ],
+    "featuredProjects": [
+        {
+            "name": "EudaAI & EUDAMED Search Platform",
+            "category": "AI Platform • Web & Mobile",
+            "organization": "EirMed Ltd",
+            "description": "Regulatory intelligence search engine (search.eudamed.com), React Native companion app, and provider-agnostic agentic AI assistant with MCP server, SSE streaming, hallucination containment gates, and Stripe usage metering.",
+            "tags": [
+                "Anthropic / OpenAI / DeepSeek",
+                "MCP",
+                "FastAPI",
+                "React & Vite",
+                "React Native",
+                "Elasticsearch",
+                "MongoDB",
+                "Stripe"
+            ]
+        },
+        {
+            "name": "MedDevMarket — B2B Marketplace",
+            "category": "Full-Stack Web",
+            "organization": "EirMed Ltd",
+            "description": "Full-stack B2B medical device marketplace connecting hospitals, manufacturers, and distributors with EUDAMED/FDA search integration, real-time Socket.IO chat, enquiry/cart workflows, and admin dashboards.",
+            "tags": [
+                "Next.js",
+                "Mantine UI",
+                "FastAPI",
+                "SQLAlchemy",
+                "Async MySQL",
+                "Socket.IO",
+                "Sentry",
+                "Tiptap"
+            ]
+        },
+        {
+            "name": "Global Regulatory ETL & Monitor Engine",
+            "category": "Data & Compliance",
+            "organization": "EirMed Ltd",
+            "description": "Multi-jurisdiction regulatory ingestion and surveillance pipeline covering EU EUDAMED, US FDA, Swissdamed, AUSUDID, Health Canada, MAUDE, and PubMed with fuzzy counterfeit UDI-DI detection and AS4/SOAP XML workers.",
+            "tags": [
+                "Python",
+                "Pandas",
+                "NLTK & RapidFuzz",
+                "MongoDB",
+                "MySQL",
+                "Zeep / SOAP",
+                "lxml / XSD",
+                "Lucee CFML"
+            ]
+        },
+        {
+            "name": "TV Time 2.0 — Web & Mobile Platform",
+            "category": "Web & Mobile Product",
+            "organization": "Independent Product",
+            "description": "Cross-platform TV tracker combining a Next.js, Prisma, PostgreSQL (Neon), and Better Auth web app on Vercel with an offline-first Expo / React Native mobile client featuring local SQLite and native Android home-screen widgets.",
+            "tags": [
+                "Next.js",
+                "Expo / React Native",
+                "Prisma",
+                "PostgreSQL",
+                "Better Auth",
+                "Expo SQLite",
+                "Android Widgets",
+                "EAS Build"
+            ]
+        },
+        {
+            "name": "BudgetEye — AI Expense Tracker",
+            "category": "Mobile + AI",
+            "organization": "Independent Product",
+            "description": "Android-first React Native and native Kotlin personal finance app that captures real-time banking notifications and SMS broadcasts, normalizes transactions in local SQLite, and uses OpenRouter LLM parsing for merchant intelligence.",
+            "tags": [
+                "React Native",
+                "Kotlin",
+                "OpenRouter LLM",
+                "Android Listeners",
+                "SQLite",
+                "TypeScript",
+                "JUnit"
+            ]
+        },
+        {
+            "name": "Huawei GT5 Sync, ParkMe & Dosmeda",
+            "category": "Native Mobile & E-Commerce",
+            "organization": "Independent Products",
+            "description": "Suite of shipped mobile apps: native Android Java wearable companion over Huawei Bluetooth Classic protocol, React Native high-accuracy parking locator with Leaflet maps, and a Firebase-backed Expo + React Vite e-commerce suite.",
+            "tags": [
+                "Java (Android)",
+                "Bluetooth Classic",
+                "React Native",
+                "Expo",
+                "Firebase",
+                "Leaflet",
+                "Swift (macOS)"
+            ]
         }
     ],
     "experience": [
         {
-            "company": "Make IT Simple",
-            "role": "Senior QA Engineer",
-            "duration": "Jan 2024 - July 2025",
-            "location": "United Kingdom",
-            "description": "Develop and implement QA strategies for UK payroll software.",
+            "company": "EirMed Ltd",
+            "role": "Lead Full-Stack & AI Engineer",
+            "duration": "Jan 2025 - Present",
+            "location": "Ireland (Remote)",
+            "description": "Leading end-to-end technical architecture, full-stack web/mobile delivery, and AI systems engineering across EirMed's global medical device regulatory intelligence and B2B marketplace ecosystem.",
             "achievements": [
-                "Ensured compliance with HMRC guidelines.",
-                "Conducted functional, regression, performance, and UAT testing.",
-                "Identified defects in payroll processing and tax calculations."
+                "Architected EudaAI, a provider-agnostic agentic AI assistant (Anthropic Claude, OpenAI, DeepSeek, OpenRouter) featuring a shared tool registry, Model Context Protocol (MCP) server, SSE streaming, strict evidence-containment guardrails, and Stripe metered billing with EU VAT handling.",
+                "Built and scaled search.eudamed.com (FastAPI, Elasticsearch, MongoDB, React/Vite, Mantine, ECharts, Tesseract.js OCR) alongside the EirMed Companion React Native mobile application.",
+                "Led full-stack development of MedDevMarket, a B2B medical device marketplace built with Next.js, FastAPI, SQLAlchemy, async MySQL, Socket.IO real-time messaging, Sentry, and Amplitude.",
+                "Engineered multi-jurisdiction Python ETL, surveillance, and regulatory submission platforms (monitor-engine, EUDAMED Vigilance, EudaMed Check) across EU EUDAMED, US FDA, Swissdamed, AUSUDID, Health Canada, and Domibus AS4/SOAP XML pipelines.",
+                "Established AI-native engineering workflows, automated test harnesses (PyTest, Playwright), and production deployment practices using Docker, PM2, and Linux servers."
+            ],
+            "tech": [
+                "TypeScript",
+                "Next.js",
+                "React",
+                "React Native",
+                "Python",
+                "FastAPI",
+                "MCP",
+                "Anthropic / OpenAI",
+                "Elasticsearch",
+                "MongoDB",
+                "MySQL",
+                "Stripe",
+                "Docker"
+            ]
+        },
+        {
+            "company": "Independent & Product Engineering",
+            "role": "Lead Full-Stack Web, Mobile & AI Engineer",
+            "duration": "2024 - Present",
+            "location": "Remote",
+            "description": "Architecting and shipping full-stack web/mobile products, AI developer tooling, and engineering/quality contributions for modern SaaS and Shopify experimentation platforms.",
+            "achievements": [
+                "Designed and shipped TV Time 2.0 (Next.js, Prisma, PostgreSQL/Neon, Better Auth, Vercel + offline-first Expo React Native app with Expo SQLite, Reanimated, EAS builds, and native Android widgets).",
+                "Built BudgetEye (React Native + native Kotlin notification/SMS capture + SQLite + OpenRouter LLM parsing), Huawei GT5 Sync (native Android Java + Bluetooth Classic protocol), ParkMe (React Native + geolocation/Leaflet), and Dosmeda E-commerce (Expo + Firebase + React Vite admin).",
+                "Developed custom AI agent skills and developer automation tooling across Claude Code, Codex, MCP servers, and native macOS Swift utilities.",
+                "Contributed engineering fixes and automated verification on high-scale Shopify A/B testing SaaS infrastructure (Next.js, Bun, Cloudflare Workers, ClickHouse, AWS, Playwright, Vercel AI SDK)."
+            ],
+            "tech": [
+                "Next.js",
+                "React Native",
+                "Expo",
+                "Kotlin",
+                "Java",
+                "Swift",
+                "Prisma",
+                "PostgreSQL",
+                "Firebase",
+                "Cloudflare Workers",
+                "ClickHouse",
+                "Vercel AI SDK"
+            ]
+        },
+        {
+            "company": "Make IT Simple",
+            "role": "Senior SDET / QA Automation Lead",
+            "duration": "Jan 2024 - Jul 2025",
+            "location": "United Kingdom (Remote)",
+            "description": "Owned quality engineering architecture, test automation, and release reliability for UK payroll and tax compliance web applications.",
+            "achievements": [
+                "Built scalable end-to-end and API automation suites across Playwright, Cypress, and Python, cutting manual regression overhead and accelerating release cycles.",
+                "Validated complex HMRC payroll, tax calculation engines, and regulatory compliance workflows across functional, integration, and performance suites.",
+                "Partnered directly with engineering leads and product managers to embed quality gates into CI/CD pipelines."
+            ],
+            "tech": [
+                "Playwright",
+                "Cypress",
+                "Python",
+                "TypeScript",
+                "REST APIs",
+                "CI/CD"
             ]
         },
         {
             "company": "Jump - Advisor AI",
-            "role": "QA Domain Specialist – AI",
+            "role": "AI Quality & Product Specialist (Web & Mobile)",
             "duration": "Nov 2023 - Jan 2024",
-            "location": "United States",
-            "description": "Manual testing of web and mobile apps for an AI-powered notetaker platform.",
+            "location": "United States (Remote)",
+            "description": "Evaluated AI reliability, voice transcription accuracy, and web/iOS/Android user journeys for an AI-powered meeting notetaker platform.",
             "achievements": [
-                "Reported wide range of bugs and usability issues.",
-                "Validated integrations with CRMs, VOIP, and calendar providers.",
-                "Evaluated AI reliability and recording accuracy.",
-                "Collaborated asynchronously with distributed team."
+                "Assessed LLM output quality, summarization reliability, and recording accuracy across web and mobile (iOS & Android) clients.",
+                "Validated complex third-party integrations across CRMs, VOIP providers, Google/Microsoft calendars, and Zoom/Meet/Teams conferencing APIs.",
+                "Delivered structured product and UX feedback driving onboarding improvements in a fast-paced async team."
+            ],
+            "tech": [
+                "AI / LLM Evaluation",
+                "Web & Mobile (iOS/Android)",
+                "CRM & Calendar APIs",
+                "OAuth Integrations"
             ]
         },
         {
             "company": "Dijitalblocks",
-            "role": "QA Consultant",
+            "role": "Technical QA Consultant",
             "duration": "Aug 2023 - Jan 2024",
-            "location": "London, UK",
-            "description": "Developed QA strategies and test plans based on project requirements.",
+            "location": "London, UK (Remote)",
+            "description": "Designed end-to-end quality strategies, automation roadmaps, and test architectures for social media, messaging, and CX platforms.",
             "achievements": [
-                "Conducted functional, regression, performance, and UAT testing.",
-                "Identified defects in Social Media platform.",
-                "Managed and built the testing plan for chatting app and CX first platform."
+                "Architected test plans covering functional, regression, performance, and UAT across web and real-time messaging applications.",
+                "Collaborated with engineering teams to resolve critical defects and harden production release pipelines."
             ]
         },
         {
             "company": "Golem Network",
-            "role": "QA Domain Specialist - Decentralized Software",
+            "role": "Distributed Systems & AI Workload Specialist",
             "duration": "Apr 2023 - Aug 2023",
-            "location": "Switzerland",
-            "description": "Comprehensive testing of Ray on Golem decentralized network.",
+            "location": "Switzerland (Remote)",
+            "description": "Validated Ray on Golem, enabling parallelized Python and AI/ML workloads across a decentralized compute marketplace.",
             "achievements": [
-                "Validated integration between Ray and Golem.",
-                "Designed test cases/scenarios for Ray Core functionalities.",
-                "Assessed system reliability for AI/ML workloads."
-            ]
-        },
-        {
-            "company": "Native Force LLC",
-            "role": "QA Domain Specialist - Payments",
-            "duration": "Jan 2023 - May 2023",
-            "location": "Cyprus",
-            "description": "End-to-end testing of payment processing solutions.",
-            "achievements": [
-                "Validated payment gateways and compliance (PCI DSS, SCA).",
-                "Tested credit/debit, digital wallets, and alternative payments.",
-                "Collaborated with developers to verify fixes."
+                "Configured and tested Ray Core clusters (tasks, actors, remote objects) on decentralized Golem nodes via YAML resource definitions and autoscaling.",
+                "Evaluated reliability and performance for CPU-intensive AI/ML workloads and beta GPU execution pipelines."
+            ],
+            "tech": [
+                "Python",
+                "Ray Distributed Computing",
+                "AI/ML Workloads",
+                "YAML",
+                "Blockchain"
             ]
         },
         {
             "company": "BLUEHALO LIMITED",
-            "role": "Senior QA Analyst",
+            "role": "Senior QA & Data Validation Analyst",
             "duration": "May 2023 - Aug 2023",
-            "location": "United States",
-            "description": "QA for e-commerce price monitoring application.",
+            "location": "United States (Remote)",
+            "description": "Led quality validation for high-volume e-commerce price monitoring and web data extraction applications.",
             "achievements": [
-                "Ensured accuracy of price data collection.",
-                "Conducted functional and regression testing."
+                "Ensured accuracy and consistency of automated price data collection pipelines across multi-vendor e-commerce platforms.",
+                "Executed functional, regression, and data-integrity validation across backend and analytics views."
             ]
         },
         {
-            "company": "Egyptian Drug Authority",
-            "role": "Senior QA Analyst",
+            "company": "Native Force LLC",
+            "role": "Payments Systems QA Specialist",
+            "duration": "Jan 2023 - May 2023",
+            "location": "Cyprus (Remote)",
+            "description": "End-to-end engineering validation of web and mobile payment processing gateways and digital wallet flows.",
+            "achievements": [
+                "Validated multi-gateway checkout integrations, credit/debit, digital wallets, and alternative payment rails for PCI DSS and SCA compliance.",
+                "Identified edge-case transaction failures and collaborated directly with developers to verify production fixes."
+            ],
+            "tech": [
+                "Payment Gateways",
+                "PCI DSS / SCA",
+                "Web & Mobile",
+                "API Testing"
+            ]
+        },
+        {
+            "company": "Egyptian Drug Authority (EDA)",
+            "role": "Senior Systems & QA Analyst",
             "duration": "Jan 2021 - Jan 2024",
             "location": "Cairo, Egypt",
-            "description": "Developed and implemented QA strategies for the Digital Transforamtion phase of EDA.",
+            "description": "Co-led systems analysis and quality engineering across the national Digital Transformation program for Egypt's pharmaceutical regulatory authority.",
             "achievements": [
-                "Ensured compliance with EDA regulations and WHO digital health standards.",
-                "Conducted functional, regression, performance, and UAT testing for 12 digital transformation modules.",
-                "Identified defects in pharmaceutical registration workflows and drug track-and-trace systems."
+                "Delivered functional, integration, performance, and UAT governance across 12 digital transformation modules including drug registration and track-and-trace systems.",
+                "Ensured full compliance with national regulatory requirements and WHO digital health standards."
+            ],
+            "tech": [
+                "Systems Analysis",
+                "SQL",
+                "Enterprise Web",
+                "Regulatory Compliance"
             ]
         },
         {
             "company": "E+",
-            "role": "QA Analyst",
+            "role": "Software Quality & Code Review Engineer",
             "duration": "Jan 2020 - Dec 2021",
-            "location": "United Kingdom",
-            "description": "Participated in code reviews and analyzed system specifications."
+            "location": "United Kingdom (Remote)",
+            "description": "Participated in full-stack code reviews, system specification design, and automated test coverage for commercial web platforms.",
+            "achievements": [
+                "Reviewed pull requests and architectural specifications to prevent defects upstream in the SDLC."
+            ]
         },
         {
             "company": "NCR Corporation",
-            "role": "Junior QA",
+            "role": "Software QA Engineer",
             "duration": "Sep 2018 - Jan 2020",
             "location": "Giza, Egypt",
-            "description": "Defect tracking and cross-functional collaboration."
+            "description": "Contributed to enterprise fintech and retail software delivery through defect analysis, test execution, and cross-functional agile collaboration.",
+            "achievements": [
+                "Established foundational SDLC/STLC engineering practices, root-cause defect triage, and agile release collaboration."
+            ]
         }
     ],
     "education": [
         {
             "institution": "Cairo University",
-            "degree": "Bachelor's degree, Information Systems and Decision Support",
+            "degree": "Bachelor's Degree, Information Systems and Decision Support",
             "year": "2012 - 2016"
-        }
-    ],
-    "projectDomains": [
-        {
-            "name": "Payroll Tech",
-            "company": "Make IT Simple",
-            "description": "Compliance and tax calculation validation for UK payroll systems.",
-            "tags": [
-                "Compliance",
-                "Tax",
-                "Data Accuracy"
-            ]
-        },
-        {
-            "name": "Artificial Intelligence",
-            "company": "Jump - Advisor AI",
-            "description": "Quality assurance for AI-powered note-taking and voice analysis.",
-            "tags": [
-                "AI",
-                "Voice",
-                "Usability"
-            ]
-        },
-        {
-            "name": "Fintech & Payments",
-            "company": "Native Force LLC",
-            "description": "End-to-end testing of secure payment gateways and digital wallets.",
-            "tags": [
-                "PCI DSS",
-                "Payments",
-                "Security"
-            ]
-        },
-        {
-            "name": "Decentralized Computing",
-            "company": "Golem Network",
-            "description": "Distributed application testing on decentralized blockchain networks.",
-            "tags": [
-                "Blockchain",
-                "Distributed Systems",
-                "Python"
-            ]
-        },
-        {
-            "name": "E-commerce",
-            "company": "BLUEHALO",
-            "description": "Validation of price monitoring and data collection systems.",
-            "tags": [
-                "Data",
-                "E-commerce",
-                "Analytics"
-            ]
         }
     ]
 }

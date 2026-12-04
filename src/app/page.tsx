@@ -10,24 +10,24 @@ export default function Home() {
     return (
         <main>
             <Header />
-            <Box component="section" bg="var(--mantine-color-body)">
+            <Box component="section" id="about" bg="var(--mantine-color-body)">
                 <Hero />
             </Box>
             <Divider />
-            <Box component="section" bg="light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6))">
+            <Box component="section" id="skills" bg="light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6))">
                 <Skills />
             </Box>
             <Divider />
-            <Box component="section">
-                <Certifications />
-            </Box>
-            <Divider />
-            <Box component="section" bg="light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6))">
+            <Box component="section" id="projects">
                 <ProjectsDomains />
             </Box>
             <Divider />
-            <Box component="section">
+            <Box component="section" id="experience" bg="light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6))">
                 <Experience />
+            </Box>
+            <Divider />
+            <Box component="section" id="certifications">
+                <Certifications />
             </Box>
         </main>
     );

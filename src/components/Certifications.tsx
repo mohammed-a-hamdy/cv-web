@@ -1,9 +1,9 @@
 import { Container, Title, Card, Text, Group, Badge, SimpleGrid, ThemeIcon } from '@mantine/core';
-import { IconCertificate, IconExternalLink } from '@tabler/icons-react';
+import { IconCertificate } from '@tabler/icons-react';
 import cvData from '@/data/cv.json';
 import { CVData } from '@/types';
 
-const data = cvData as unknown as CVData;
+const data: CVData = cvData;
 
 export function Certifications() {
     const { certifications } = data;
@@ -21,7 +21,7 @@ export function Certifications() {
                             </ThemeIcon>
 
                             <div style={{ flex: 1 }}>
-                                <Text fw={500} size="lg" lh={1.2} mb={4}>{cert.name}</Text>
+                                <Text fw={600} size="lg" lh={1.25} mb={4}>{cert.name}</Text>
                                 <Text size="sm" c="dimmed" mb={2}>{cert.issuer}</Text>
                                 <Text size="xs" c="dimmed" mb="sm">Issued {cert.date}</Text>
 
@@ -32,9 +32,11 @@ export function Certifications() {
                                 )}
 
                                 {cert.skills && (
-                                    <Group gap={4} mt="xs">
-                                        {cert.skills.map(skill => (
-                                            <Badge key={skill} size="xs" variant="outline" color="gray">{skill}</Badge>
+                                    <Group gap={6} mt="xs">
+                                        {cert.skills.map((skill) => (
+                                            <Badge key={skill} size="xs" variant="outline" color="gray" style={{ textTransform: 'none' }}>
+                                                {skill}
+                                            </Badge>
                                         ))}
                                     </Group>
                                 )}
